@@ -86,18 +86,18 @@ export function Stays() {
     <section
       id="estancias"
       ref={sectionRef}
-      className="surface-dark scroll-mt-16 py-16 sm:py-24"
+      className="surface-ivory scroll-mt-16 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-col justify-between gap-4 pb-10 md:flex-row md:items-end">
           <h2
             data-stays-head
-            className="text-3xl font-semibold tracking-[-0.025em] text-[#f7f2ec] sm:text-4xl"
+            className="text-3xl font-semibold tracking-[-0.025em] text-[#1d1215] sm:text-4xl"
           >
             {HOTEL.stays.titleLine1} {HOTEL.stays.titleLine2Accent}
           </h2>
 
-          <p data-stays-head className="max-w-xs text-sm text-[#baa9a3]">
+          <p data-stays-head className="max-w-xs text-sm text-[#665558]">
             {HOTEL.stays.disclaimer}
           </p>
         </div>
@@ -112,7 +112,7 @@ export function Stays() {
                 <div
                   data-stay-rule
                   className={`h-px w-full will-change-transform ${
-                    isFeatured ? "bg-[var(--hotel-champagne)]/60" : "bg-white/12"
+                    isFeatured ? "bg-[#582732]/45" : "bg-[#1d1215]/12"
                   }`}
                 />
 
@@ -122,7 +122,7 @@ export function Stays() {
                     href={HOTEL.phone.href}
                     data-stay-mask
                     aria-label={`Consultar estancia de ${option.duration} — ${option.price}`}
-                    className={`relative block aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#1c0f13] lg:col-span-7 ${
+                    className={`relative block aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#e8dfd4] lg:col-span-7 ${
                       imageOnRight ? "lg:order-2" : "lg:order-1"
                     }`}
                   >
@@ -145,14 +145,14 @@ export function Stays() {
                       data-stay-copy
                       className="flex items-baseline justify-between gap-4"
                     >
-                      <h3 className="text-2xl font-semibold tracking-[-0.02em] text-[#f7f2ec] sm:text-3xl">
+                      <h3 className="text-2xl font-semibold tracking-[-0.02em] text-[#1d1215] sm:text-3xl">
                         {option.duration}
                       </h3>
                       <span
                         className={`shrink-0 text-2xl font-semibold tracking-[-0.02em] tabular-nums sm:text-3xl ${
                           isFeatured || option.priceIsItalicAccent
-                            ? "text-[var(--hotel-champagne)]"
-                            : "text-[#f7f2ec]"
+                            ? "text-[#582732]"
+                            : "text-[#1d1215]"
                         }`}
                       >
                         {option.price}
@@ -161,14 +161,14 @@ export function Stays() {
 
                     <p
                       data-stay-copy
-                      className="mt-4 max-w-md text-base leading-relaxed text-[#d5c8c2]"
+                      className="mt-4 max-w-md text-base leading-relaxed text-[#4a3c3f]"
                     >
                       {option.description}
                     </p>
 
                     <p
                       data-stay-copy
-                      className="mt-5 text-sm leading-relaxed text-[#baa9a3]"
+                      className="mt-5 text-sm leading-relaxed text-[#665558]"
                     >
                       {option.highlights.join(" · ")}
                     </p>
@@ -177,7 +177,7 @@ export function Stays() {
                       {isFeatured ? (
                         <a
                           href={HOTEL.phone.href}
-                          className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#f7f2ec] px-7 text-sm font-medium text-[#11090c] transition-colors duration-200 hover:bg-[var(--hotel-champagne)]"
+                          className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#582732] px-7 text-sm font-medium text-[#fcf9f5] transition-colors duration-200 hover:bg-[#471e27]"
                         >
                           <Phone
                             strokeWidth={1.5}
@@ -189,7 +189,7 @@ export function Stays() {
                       ) : (
                         <a
                           href={HOTEL.phone.href}
-                          className="group inline-flex min-h-[44px] items-center gap-1.5 border-b border-white/25 pb-0.5 text-sm font-medium text-[#f7f2ec] transition-colors duration-200 hover:border-[var(--hotel-champagne)] hover:text-[var(--hotel-champagne)]"
+                          className="group inline-flex min-h-[44px] items-center gap-1.5 border-b border-[#1d1215]/25 pb-0.5 text-sm font-medium text-[#1d1215] transition-colors duration-200 hover:border-[#582732] hover:text-[#582732]"
                         >
                           <span>Consultar disponibilidad</span>
                           <ArrowUpRight

@@ -71,7 +71,13 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:block">
+        <div className="hidden items-center gap-5 md:flex">
+          <a
+            href={HOTEL.phone.href}
+            className="hidden text-sm font-normal text-[#d5c8c2] tabular-nums transition-colors hover:text-[#f7f2ec] lg:inline-flex"
+          >
+            {HOTEL.phone.display}
+          </a>
           <Button
             variant="default"
             size="pill-nav"

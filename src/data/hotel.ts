@@ -12,6 +12,19 @@ export interface RoomFeature {
   };
 }
 
+export type StayHighlightIcon =
+  | "snowflake"
+  | "tv"
+  | "credit-card"
+  | "wifi"
+  | "car"
+  | "clock";
+
+export interface StayHighlight {
+  label: string;
+  icon: StayHighlightIcon;
+}
+
 export interface StayOption {
   id: string;
   tag: string;
@@ -20,7 +33,7 @@ export interface StayOption {
   priceIsItalicAccent?: boolean;
   featured?: boolean;
   description: string;
-  highlights: string[];
+  highlights: StayHighlight[];
   image: {
     src: string;
     alt: string;
@@ -340,9 +353,11 @@ export const HOTEL: HotelData = {
         description:
           "Estancia de 6 horas para descansar en una habitación recién remodelada.",
         highlights: [
-          "Aire acondicionado y pantalla grande",
-          "Acceso con tarjeta electrónica y Wi-Fi gratis",
-          "Estacionamiento amplio (confirma costo en recepción)",
+          { icon: "snowflake", label: "Aire acondicionado" },
+          { icon: "tv", label: "Pantalla grande" },
+          { icon: "credit-card", label: "Tarjeta electrónica" },
+          { icon: "wifi", label: "Wi-Fi gratis" },
+          { icon: "car", label: "Estacionamiento amplio (confirma costo)" },
         ],
         image: {
           src: "https://images.unsplash.com/photo-1552858725-2758b5fb1286?auto=format&fit=crop&w=1200&q=80",
@@ -358,9 +373,11 @@ export const HOTEL: HotelData = {
         description:
           "Estancia de 12 horas en la misma habitación recién remodelada, con más tiempo para descansar.",
         highlights: [
-          "Aire acondicionado y pantalla grande",
-          "Acceso con tarjeta electrónica y Wi-Fi gratis",
-          "Estacionamiento amplio (confirma costo en recepción)",
+          { icon: "snowflake", label: "Aire acondicionado" },
+          { icon: "tv", label: "Pantalla grande" },
+          { icon: "credit-card", label: "Tarjeta electrónica" },
+          { icon: "wifi", label: "Wi-Fi gratis" },
+          { icon: "car", label: "Estacionamiento amplio (confirma costo)" },
         ],
         image: {
           src: "https://images.unsplash.com/photo-1680210851458-b7dc5685e06e?auto=format&fit=crop&w=1200&q=80",
@@ -376,9 +393,11 @@ export const HOTEL: HotelData = {
         description:
           "Estancia por noche completa; consulta tarifa y disponibilidad directamente por teléfono.",
         highlights: [
-          "Aire acondicionado y pantalla grande",
-          "Acceso con tarjeta electrónica y Wi-Fi gratis",
-          "Recepción abierta las 24 horas",
+          { icon: "snowflake", label: "Aire acondicionado" },
+          { icon: "tv", label: "Pantalla grande" },
+          { icon: "credit-card", label: "Tarjeta electrónica" },
+          { icon: "wifi", label: "Wi-Fi gratis" },
+          { icon: "clock", label: "Recepción 24 horas" },
         ],
         image: {
           src: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",

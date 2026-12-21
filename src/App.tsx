@@ -5,7 +5,6 @@ import { Hero } from "@/components/sections/Hero";
 import { Location } from "@/components/sections/Location";
 import { Navbar } from "@/components/sections/Navbar";
 import { Reviews } from "@/components/sections/Reviews";
-import { Stats } from "@/components/sections/Stats";
 import { Stays } from "@/components/sections/Stays";
 import { MobileCallFab } from "@/components/MobileCallFab";
 
@@ -23,7 +22,6 @@ export function App() {
 
       <main id="contenido-principal">
         <Hero />
-        <Stats />
         <Stays />
         <Reviews />
         <Location />

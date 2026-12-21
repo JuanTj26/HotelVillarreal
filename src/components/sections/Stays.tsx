@@ -1,10 +1,28 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowUpRight, Phone } from "lucide-react";
-import { HOTEL } from "@/data/hotel";
+import {
+  ArrowUpRight,
+  Car,
+  Clock,
+  CreditCard,
+  Phone,
+  Snowflake,
+  Tv,
+  Wifi,
+} from "lucide-react";
+import { HOTEL, type StayHighlightIcon } from "@/data/hotel";
 
 gsap.registerPlugin(ScrollTrigger);
+
+const HIGHLIGHT_ICONS: Record<StayHighlightIcon, typeof Tv> = {
+  snowflake: Snowflake,
+  tv: Tv,
+  "credit-card": CreditCard,
+  wifi: Wifi,
+  car: Car,
+  clock: Clock,
+};
 
 export function Stays() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -166,12 +184,32 @@ export function Stays() {
                       {option.description}
                     </p>
 
-                    <p
+                    <ul
                       data-stay-copy
-                      className="mt-5 text-sm leading-relaxed text-[#665558]"
+                      className="mt-6 grid grid-cols-1 gap-x-4 gap-y-2.5 sm:grid-cols-2"
                     >
-                      {option.highlights.join(" · ")}
-                    </p>
+                      {option.highlights.map((item, itemIdx) => {
+                        const Icon = HIGHLIGHT_ICONS[item.icon];
+                        const isLastOdd =
+                          itemIdx === option.highlights.length - 1 &&
+                          option.highlights.length % 2 === 1;
+                        return (
+                          <li
+                            key={item.label}
+                            className={`flex items-center gap-2.5 text-sm text-[#4a3c3f] ${
+                              isLastOdd ? "sm:col-span-2" : ""
+                            }`}
+                          >
+                            <Icon
+                              strokeWidth={1.5}
+                              className="size-4 shrink-0 text-[#582732]"
+                              aria-hidden="true"
+                            />
+                            <span>{item.label}</span>
+                          </li>
+                        );
+                      })}
+                    </ul>
 
                     <div data-stay-copy className="mt-7">
                       {isFeatured ? (

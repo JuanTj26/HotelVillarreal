@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/jpeg" href="/images/logo-villarreal.jpg" />
+    <title>Hotel Villarreal | Habitaciones remodeladas en Nezahualcóyotl</title>
+    <meta
+      name="description"
+      content="Hotel Villarreal en Av. Pantitlán 360, Col. Evolución, Cd. Nezahualcóyotl. Habitaciones recién remodeladas con aire acondicionado, pantalla grande, Wi-Fi gratis, estacionamiento amplio y recepción abierta las 24 horas."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Hotel Villarreal" />
+    <meta
+      property="og:title"
+      content="Hotel Villarreal | Habitaciones remodeladas en Nezahualcóyotl"
+    />
+    <meta
+      property="og:description"
+      content="Habitaciones recién remodeladas con aire acondicionado, pantalla grande y acceso con tarjeta electrónica. Recepción abierta las 24 horas en Av. Pantitlán 360."
+    />
+
+    <!-- Google Fonts: Inter (limpia, legible y uniforme en todo el sitio) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- JSON-LD schema.org Hotel -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Hotel Villarreal",
+        "legalName": "Hotel Villareal S.A. de C.V.",
+        "description": "Hotel en Cd. Nezahualcóyotl con habitaciones recién remodeladas, aire acondicionado, persiana eléctrica, acceso con tarjeta electrónica, pantalla grande, Wi-Fi gratis, estacionamiento amplio y recepción abierta las 24 horas.",
+        "telephone": "+52 55 5797 5055",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Pantitlán 360, Col. Evolución",
+          "addressLocality": "Cd. Nezahualcóyotl",
+          "addressRegion": "Estado de México",
+          "postalCode": "57700",
+          "addressCountry": "MX"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 19.39741646,
+          "longitude": -99.0226226
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Hotel+Villarreal+Av.+Pantitl%C3%A1n+360+Nezahualc%C3%B3yotl",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.1",
+          "reviewCount": "863",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Recepción 24 horas", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Wi-Fi gratis", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Estacionamiento amplio", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Servicio a la habitación", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Desayuno", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Minibar en habitaciones", "value": true }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
